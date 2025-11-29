@@ -1,0 +1,1238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlinkIt Clone</title>
+    <link rel="shortcut icon" href="images/logo.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+</head>
+
+<body>
+
+    <!-- ==== Header Section Start here ===== -->
+    <header class=" py-2 border-bottom shadow-sm">
+        <div class="header-container container-fluid ">
+            <div class="row align-items-center g-2">
+
+                <!-- Logo -->
+                <div class="col-auto">
+                    <div class="logo">
+                        <span>blink</span><strong>it</strong>
+                    </div>
+                </div>
+
+                <!-- Delivery info -->
+                <div class="col-auto d-none d-md-block delivery-content">
+                    <div class="d-flex flex-column lh-sm">
+                        <strong>Delivery in 8 minutes</strong>
+                        <small class="text-muted location-text">B62, Pocket B, South City I, Sector... <span><i
+                                    class="fa-solid fa-angle-down"></i></span></small>
+                    </div>
+                </div>
+
+                <!-- Search bar -->
+                <div class="col-md col-12">
+                    <div class="position-relative search-bar">
+                        <i class="fas fa-search search-icon"></i>
+                        <input type="text" class="form-control" placeholder='Search "milk"' />
+                    </div>
+                </div>
+
+                <!-- Login -->
+                <div class="col-auto d-none d-md-block me-4 ">
+                    <a href="#" class="btn login-btn">Login</a>
+                </div>
+
+                <!-- Cart -->
+                <div class="col-auto me-5">
+                    <button class="cart-btn d-flex align-items-center">
+                        <i class="fas fa-shopping-cart me-2"></i>
+                        <span class="d-none d-md-inline">My Cart</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- ==== Header Section End here ====== -->
+
+    <!-- ===== Banner Section Start here ===== -->
+    <section class="banner-section">
+        <!-- first banner section -->
+        <div class="upper-banner ">
+                <img src="images/img1.webp" alt="Paan Corner">
+        </div>
+
+        <!-- second banners section -->
+        <div class="lower-banners container">
+            <div class="row g-4 ">
+                <div class="col-md-4 col-12 ">
+                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=350/layout-engine/2023-07/pharmacy-WEB.jpg"
+                        class="img-fluid rounded" />
+                </div>
+                <div class="col-md-4 col-12">
+                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=350/layout-engine/2023-03/Pet-Care_WEB.jpg"
+                        class="img-fluid rounded" />
+                </div>
+                <div class="col-md-4 col-12">
+                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=350/layout-engine/2023-03/babycare-WEB.jpg"
+                        class="img-fluid rounded" />
+                </div>
+            </div>
+        </div>
+
+        
+    </section>
+    <!-- ===== Banner Section ends here ===== -->
+
+    <!-- ===== Display All Categories Section Start here ===== -->
+    <section class="categories mt-4 py-4 ">
+        <div class="container ">
+            <div class="wrapper-category d-flex flex-wrap justify-content-center ">
+
+                <!-- Category card -->
+                <div class="category-card text-center ">
+                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=120/layout-engine/2022-12/paan-corner_web.png"
+                        alt="Paan Corner" class="img-fluid">
+                </div>
+
+                <div class="category-card text-center ">
+                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=120/layout-engine/2022-11/Slice-2_10.png"
+                        alt="Dairy" class="img-fluid">
+                </div>
+
+                <div class="category-card text-center ">
+                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=120/layout-engine/2022-11/Slice-3_9.png"
+                        alt="Dairy" class="img-fluid">
+                </div>
+
+                <div class="category-card text-center ">
+                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=120/layout-engine/2022-11/Slice-4_9.png"
+                        alt="Dairy" class="img-fluid">
+                </div>
+
+                <div class="category-card text-center ">
+                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=120/layout-engine/2022-11/Slice-5_4.png"
+                        alt="Fruits" class="img-fluid">
+                </div>
+
+                <div class="category-card text-center ">
+                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=120/layout-engine/2022-11/Slice-6_5.png"
+                        alt="Fruits" class="img-fluid">
+                </div>
+
+                <div class="category-card text-center ">
+                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=120/layout-engine/2022-11/Slice-7_3.png"
+                        alt="Fruits" class="img-fluid">
+                </div>
+
+                <div class="category-card text-center ">
+                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=120/layout-engine/2022-11/Slice-8_4.png"
+                        alt="Fruits" class="img-fluid">
+                </div>
+
+                <div class="category-card text-center">
+                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=120/layout-engine/2022-11/Slice-9_3.png"
+                        alt="Dairy" class="img-fluid">
+                </div>
+
+                <div class="category-card text-center">
+                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=120/layout-engine/2022-11/Slice-10.png"
+                        alt="Paan Corner" class="img-fluid">
+                </div>
+
+                <div class="category-card text-center">
+                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=120/layout-engine/2022-11/Slice-11.png"
+                        alt="Paan Corner" class="img-fluid">
+                </div>
+
+                <div class="category-card text-center">
+                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=120/layout-engine/2022-11/Slice-12.png"
+                        alt="Paan Corner" class="img-fluid">
+                </div>
+
+                <div class="category-card text-center ">
+                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=120/layout-engine/2022-11/Slice-13.png"
+                        alt="Fruits" class="img-fluid">
+                </div>
+
+
+                <div class="category-card text-center">
+                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=120/layout-engine/2022-11/Slice-14.png"
+                        alt="Paan Corner" class="img-fluid">
+                </div>
+
+                <div class="category-card text-center">
+                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=120/layout-engine/2022-11/Slice-15.png"
+                        alt="Paan Corner" class="img-fluid">
+                </div>
+
+                <div class="category-card text-center">
+                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=120/layout-engine/2022-11/Slice-16.png"
+                        alt="Paan Corner" class="img-fluid">
+                </div>
+
+                <div class="category-card text-center">
+                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=120/layout-engine/2022-11/Slice-17.png"
+                        alt="Fruits" class="img-fluid">
+                </div>
+
+                <div class="category-card text-center">
+                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=120/layout-engine/2022-11/Slice-18.png"
+                        alt="Fruits" class="img-fluid">
+                </div>
+
+                <div class="category-card text-center">
+                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=120/layout-engine/2022-11/Slice-19.png"
+                        alt="Fruits" class="img-fluid">
+                </div>
+
+                <div class="category-card text-center">
+                    <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=120/layout-engine/2022-11/Slice-20.png"
+                        alt="Dairy" class="img-fluid">
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- ===== Display All Categories Section ends here-->
+
+    <!-- ====== Dairy, Bread & Eggs section Start here ======= -->
+    <section class="py-4">
+        <div class="container">
+            <!-- Section Heading -->
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h4 class="fw-bold">Dairy, Bread & Eggs</h4>
+                <a href="#" class="text-success text-decoration-none fw-semibold">see all</a>
+            </div>
+
+            <!-- Product Cards Grid -->
+            <div class="row g-4 justify-content-center">
+                <!-- Example 1 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2 ">
+                    <div class="card h-100 rounded-3 shadow-sm ">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/5734b087-3ad9-485f-bbe2-52079cd9e35d.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Amul Taaza Toned Milk</h6>
+                                <p class="small text-muted mb-1">500 ml</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹29</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 2 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/5b0b324b-9b14-4b97-9aef-c8045b734e95.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Harvest Gold 100% Atta Whole Wheat Bread</h6>
+                                <p class="small text-muted mb-1">400 g</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹60</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 3 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/628c97e0-5ed4-425d-a667-1d3bfa6f0bde.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Amul Gold Full Cream Milk</h6>
+                                <p class="small text-muted mb-1">500 ml</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹35</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 4 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/613787ac-f983-4cfb-b534-e219c8d47b39.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Amul Salted Butter</h6>
+                                <p class="small text-muted mb-1">100 g</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹62</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 5 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/4bf10560-0335-4667-b125-5c7b1c653c60.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Table White White Eggs</h6>
+                                <p class="small text-muted mb-1">10 pieces</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹99</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 6 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/87c1c525-750e-475f-91d1-f155026ddaa1.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Amul Lactose Free Milk</h6>
+                                <p class="small text-muted mb-1">250 ml</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹26</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 7 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/e47341cd-d920-4c0a-a9f2-20d663976cd0.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Amul Masti Cup Curd</h6>
+                                <p class="small text-muted mb-1">200 g</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹24</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 8 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/9b3e11ab-9a5d-463d-b098-379a04ce5b7e.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Harvest Gold White Bread</h6>
+                                <p class="small text-muted mb-1">350 g</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹30</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 9 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/e7023096-622d-4e2e-9c2c-a7689262c36f.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Amul Masti Pouch Curd</h6>
+                                <p class="small text-muted mb-1">1 kg</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹77</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 10 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=450/da/cms-assets/cms/product/54c6b89f-b69d-4060-be64-882c5187e772.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Mother Dairy Ultimate Cup Curd</h6>
+                                <p class="small text-muted mb-1">400 g</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹55</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 11 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/2b146201-870b-4bb8-aee7-8ef0377cbe2b.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Mother Dairy Classic Pouch Pouch Curd</h6>
+                                <p class="small text-muted mb-1">390 g</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹35</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 12 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=450/da/cms-assets/cms/product/85328b8b-c5e3-4573-90a9-70ba6daaec6f.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Table White Eggs (6 pcs)</h6>
+                                <p class="small text-muted mb-1">6 pieces</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹60</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- ====== Dairy, Bread & Eggs section ends here ======= -->
+
+    <!-- ======= Rolling paper & tobacco section Start here ======= -->
+    <section class="py-4">
+        <div class="container">
+            <!-- Section Heading -->
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h4 class="fw-bold">Rolling paper & tobacco</h4>
+                <a href="#" class="text-success text-decoration-none fw-semibold">see all</a>
+            </div>
+
+            <!-- Product Cards Grid -->
+            <div class="row g-4 justify-content-center">
+                <!-- Example 1 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2 ">
+                    <div class="card h-100 border rounded-3 shadow-sm ">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/0f8ebd88-7b67-4542-bda1-87f8182d767d.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Ultimate Rolling Paper with Filter Tips...</h6>
+                                <p class="small text-muted mb-1">1 pack (32 pieces)</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹90</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 2 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/aea43219-ee8f-4ffc-993d-7cbc19bc348d.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Brown Rolling Paper Cones - Stash Pro</h6>
+                                <p class="small text-muted mb-1">6 pieces</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹90</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 3 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/71ddb6c0-c8d8-47fb-80d6-e89bce9fd498.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Perfect Rolled Cones (Natural) - Bongchie</h6>
+                                <p class="small text-muted mb-1">3 pack</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹45</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 4 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/500d636d-e59e-4835-a0e5-3d8e7ad26d3b.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Brown Ripper Rolling Paper 32 Leaves + 32 Roaches
+                                    Stash Pro</h6>
+                                <p class="small text-muted mb-1">1 pack (64 pieces)</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹120</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 5 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/f53cbbd4-0a1f-4878-9de9-600f9549d725.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Perforated Wide Tips Roach - Raw</h6>
+                                <p class="small text-muted mb-1">1 pack (50 pieces)</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹45</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 6 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/2a6eb6af-8143-4195-a788-c350255a8e1e.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Ultimate Rolling Paper with Filter Tips & Crushing...
+                                </h6>
+                                <p class="small text-muted mb-1">1 pack (32 Leaves + 32 Filters)</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹80</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- ======= Rolling paper & tobacco section ends here ======= -->
+
+    <!-- ======== Snacks & Munchies Section Start here ====== -->
+    <section class="py-4">
+        <div class="container">
+            <!-- Section Heading -->
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h4 class="fw-bold">Snacks & Munchies</h4>
+                <a href="#" class="text-success text-decoration-none fw-semibold">see all</a>
+            </div>
+
+            <!-- Product Cards Grid -->
+            <div class="row g-4 justify-content-center">
+                <!-- Example 1 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2 ">
+                    <div class="card h-100 border rounded-3 shadow-sm ">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/4a2d5e14-4425-4d2d-8958-6d51c6fd73d9.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Lo! Foods Gluten Free Millet Ragi Chips Healthy Snacks
+                                </h6>
+                                <p class="small text-muted mb-1">75 g</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹99</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 2 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/4ec64b71-d957-4ebd-afbc-abd5b7ba34fe.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">DOKi Tokyo Teriyaki Chicken Jerky</h6>
+                                <p class="small text-muted mb-1">30 g</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹199</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 3 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/e6154435-bbb6-45bb-963d-728dbef78b74.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Moi Soi White Rice Paper</h6>
+                                <p class="small text-muted mb-1">100 g</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹173</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 4 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=450/da/cms-assets/cms/product/0152278c-3d9b-4338-ae6b-b861503c981b.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Pringles Original Potato Chips</h6>
+                                <p class="small text-muted mb-1">107 g</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹116</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 5 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=450/da/cms-assets/cms/product/1078c87e-c781-4b3e-9ea2-fc027cf77e8d.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Kettle Studio Rock Sea Salt & English Vinegar Potato
+                                    Chips </h6>
+                                <p class="small text-muted mb-1">113 g</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹99</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 6 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=450/da/cms-assets/cms/product/867f7ef8-40b8-49a7-af6d-26bb4d5d924b.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Takis Fuego Rolled Tortilla Chips</h6>
+                                <p class="small text-muted mb-1">28.4 g</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹170</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- ======== Snacks & Munchies Section ends here ====== -->
+
+    <!-- ======= Cold Drinks & Juices Section Start here ======= -->
+    <section class="py-4">
+        <div class="container">
+            <!-- Section Heading -->
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h4 class="fw-bold">Cold Drinks & Juices</h4>
+                <a href="#" class="text-success text-decoration-none fw-semibold">see all</a>
+            </div>
+
+            <!-- Product Cards Grid -->
+            <div class="row g-4 justify-content-center">
+                <!-- Example 1 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2 ">
+                    <div class="card h-100 border rounded-3 shadow-sm ">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/e142d3d3-99fd-4f7b-a778-91875ae3ff72.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Mother Dairy Probiotic Tadka Salted Buttermilk </h6>
+                                <p class="small text-muted mb-1">270 ml</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹10</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 2 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/174a0f24-b3e7-4eaa-b94b-e8e26db08d4b.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Coca-Cola Diet Coke Soft Drink</h6>
+                                <p class="small text-muted mb-1">180 ml</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹25</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 3 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/6834c88e-a97d-44cc-8c41-273f5f39c5eb.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Coca-Cola Soft Drink (750 ml)</h6>
+                                <p class="small text-muted mb-1">750 ml</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹40</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 4 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/2faf253a-7e5b-4d53-9774-350add8d50b5.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Bisleri Packaged Water (1 l)</h6>
+                                <p class="small text-muted mb-1">1 ltr</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹20</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 5 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/d217aa6c-9907-44bf-807e-cdd2bb8fbfdd.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Catch Club Soda Water</h6>
+                                <p class="small text-muted mb-1">750 ml</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹25</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 6 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=450/da/cms-assets/cms/product/4a073ccc-8df2-4099-935a-b6494381aefa.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Amul Kool Badam Flavoured Milk</h6>
+                                <p class="small text-muted mb-1">180 ml</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹25</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- ======= Cold Drinks & Juices Section ends here ======= -->
+
+    <!-- ====== Candies & Gums section Start here ======= -->
+    <section class="py-4">
+        <div class="container">
+            <!-- Section Heading -->
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h4 class="fw-bold">Candies & Gums</h4>
+                <a href="#" class="text-success text-decoration-none fw-semibold">see all</a>
+            </div>
+
+            <!-- Product Cards Grid -->
+            <div class="row g-4 justify-content-center">
+                <!-- Example 1 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2 ">
+                    <div class="card h-100 border rounded-3 shadow-sm ">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/4f10d180-8987-4870-9c5a-04635e58005b.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Happydent Wave Sugarfree Mint Chewing Gum 18 Pcs</h6>
+                                <p class="small text-muted mb-1">28.9 g</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹48</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 2 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/b417aadf-8504-4db2-9560-469a80461509.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Trident Spearmint Gum (Sugar Free)</h6>
+                                <p class="small text-muted mb-1">1 pack (14 pieces)</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹160</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 3 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/a53c3639-417c-4cbe-80b2-79ebd53c6c96.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Mr. Merchant Anardana Goli</h6>
+                                <p class="small text-muted mb-1">300 g</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹279</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 4 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/d4c37972-8b4d-4d65-a5e3-10cc6a0c7480.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Boomer Krunch Chewing Gum</h6>
+                                <p class="small text-muted mb-1">28.8 g</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹50</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 5 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=450/da/cms-assets/cms/product/b953362d-6f55-44fd-9904-f5a1cccb5d33.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Trident Tropical Twist Chewing Gum (Sugar Free)</h6>
+                                <p class="small text-muted mb-1">1 pack (14 pieces)</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹160</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 6 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=450/da/cms-assets/cms/product/2fb3bbf4-3bfa-447f-a225-0b4f34b05a62.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Americano Spearmint Sugar Free Mint Candies</h6>
+                                <p class="small text-muted mb-1">14 g</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹140</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- ====== Candies & Gums section ends here ======= -->
+
+    <!-- ===== Mouth fresheners Section Start here ====== -->
+    <section class="py-4"> 
+        <div class="container">
+            <!-- Section Heading -->
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h4 class="fw-bold">Mouth fresheners</h4>
+                <a href="#" class="text-success text-decoration-none fw-semibold">see all</a>
+            </div>
+
+            <!-- Product Cards Grid -->
+            <div class="row g-4 justify-content-center">
+                <!-- Example 1 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2 ">
+                    <div class="card h-100 border rounded-3 shadow-sm ">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/7b79cfd3-8559-4efc-aaa3-2804fcc5f68b.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Pass Pass Sweet Magic Mix Mouth Freshener</h6>
+                                <p class="small text-muted mb-1">105 g</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹64</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 2 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=450/da/cms-assets/cms/product/8997159e-c098-4aba-ade2-e75ac1e63f1d.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Urban Platter Rose Petal Gulkand</h6>
+                                <p class="small text-muted mb-1">300 g</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹243</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 3 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=450/da/cms-assets/cms/product/c758fa6f-b5d4-4529-8b6b-c6a44c218340.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Perfora Mouth Spray - Instant Fresh Breath (SCO)</h6>
+                                <p class="small text-muted mb-1">10 ml</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹125</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 4 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=450/da/cms-assets/cms/product/60604689-b880-4100-9c86-73aa2742fa29.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Chandan Sweety Imli Digestive Tablets</h6>
+                                <p class="small text-muted mb-1">150 g</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹165</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 5 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=450/da/cms-assets/cms/product/25ea72e2-ee01-4052-b416-6ee454127a7e.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2 mt-auto">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">SURILI Eliachi & Saunf Mukhvas Mouth Freshener</h6>
+                                <p class="small text-muted mb-1">180 g</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹234</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 6 -->
+                <div class="product-cart col-6 col-sm-4 col-md-3 col-lg-2">
+                    <div class="card h-100 border rounded-3 shadow-sm">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=450/da/cms-assets/cms/product/be1637fe-e7e6-439f-b4a0-9631094adb28.png"
+                            class="card-img-top p-3" alt="Amul Gold Milk">
+                        <p class="delivery-time small mb-1 rounded-2">🕐 8 MINS</p>
+                        <div class="card-body p-2">
+                            <div class="product-details">
+                                <h6 class="card-title small mb-1">Kiwi Kisan Window Raw Honey Gulkand</h6>
+                                <p class="small text-muted mb-1">500 g</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>₹399</strong>
+                                <button class="btn btn-outline-success btn-sm ps-3 pe-3 add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- ===== Mouth fresheners Section ends here ====== -->
+
+    <!-- ===== Footer Section Start here ======= -->
+    <footer class="mt-5 bg-light pt-5 pb-3 footer-section">
+        <div class="container">
+            <div class="row">
+
+                <!-- Useful Links -->
+                <div class="col-md-4 mb-4 useful-links">
+                    <h5 class="fw-bold  mb-4">Useful Links</h5>
+                    <div class="row">
+                        <div class="col-4">
+                            <ul class="list-unstyled">
+                                <li><a href="#" class="text-muted text-decoration-none">Blog</a></li>
+                                <li><a href="#" class="text-muted text-decoration-none">Privacy</a></li>
+                                <li><a href="#" class="text-muted text-decoration-none">Terms</a></li>
+                                <li><a href="#" class="text-muted text-decoration-none">FAQs</a></li>
+                                <li><a href="#" class="text-muted text-decoration-none">Security</a></li>
+                                <li><a href="#" class="text-muted text-decoration-none">Contact</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="col-4">
+                            <ul class="list-unstyled">
+                                <li><a href="#" class="text-muted text-decoration-none">Partner</a></li>
+                                <li><a href="#" class="text-muted text-decoration-none">Franchise</a></li>
+                                <li><a href="#" class="text-muted text-decoration-none">Seller</a></li>
+                                <li><a href="#" class="text-muted text-decoration-none">Warehouse</a></li>
+                                <li><a href="#" class="text-muted text-decoration-none">Deliver</a></li>
+                                <li><a href="#" class="text-muted text-decoration-none">Resources</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="col-4">
+                            <ul class="list-unstyled">
+                                <li><a href="#" class="text-muted text-decoration-none">Recipes</a></li>
+                                <li><a href="#" class="text-muted text-decoration-none">Bistro</a></li>
+                                <li><a href="#" class="text-muted text-decoration-none">District</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Categories -->
+                <div class="col-md-8 mb-4">
+                    <div class="d-flex align-items-center mb-4 gap-4">
+                        <h5 class="fw-bold mb-0 me-2 ">Categories</h5>
+                        <a href="#" class="text-success fw-semibold text-decoration-none">see all</a>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-4 col-6">
+                            <ul class="list-unstyled text-muted">
+                                <li>Vegetables & Fruits</li>
+                                <li>Cold Drinks & Juices</li>
+                                <li>Bakery & Biscuits</li>
+                                <li>Dry Fruits, Masala & Oil</li>
+                                <li>Paan Corner</li>
+                                <li>Pharma & Wellness</li>
+                                <li>Personal Care</li>
+                                <li>Beauty & Cosmetics</li>
+                                <li>Kitchen & Dining</li>
+                                <li>Books</li>
+                                <li>E-Gift Cards</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-4 col-6">
+                            <ul class="list-unstyled text-muted">
+                                <li>Dairy & Breakfast</li>
+                                <li>Instant & Frozen Food</li>
+                                <li>Sweet Tooth</li>
+                                <li>Sauces & Spreads</li>
+                                <li>Organic & Premium</li>
+                                <li>Cleaning Essentials</li>
+                                <li>Ice Creams & Frozen Desserts</li>
+                                <li>Fashion & Accessories</li>
+                                <li>Electronics & Electricals</li>
+                                <li>Toys & Games</li>
+                                <li>Rakhi Gifts</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-4 col-6">
+                            <ul class="list-unstyled text-muted">
+                                <li>Munchies</li>
+                                <li>Tea, Coffee & Health Drinks</li>
+                                <li>Atta, Rice & Dal</li>
+                                <li>Chicken, Meat & Fish</li>
+                                <li>Baby Care</li>
+                                <li>Home & Office</li>
+                                <li>Pet Care</li>
+                                <li>Magazines</li>
+                                <li>Stationery Needs</li>
+                                <li>Print Store</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Info -->
+            <div class="row align-items-center mt-4 pt-3 border-top">
+                <!-- Copyright -->
+                <div class="col-md-4 text-center text-md-start mb-3 mb-md-0">
+                    &copy; Blink Commerce Private Limited, 2016–2025
+                </div>
+
+                <!-- App Store Buttons -->
+                <div class="col-md-4 text-center mb-3 mb-md-0 d-flex gap-2">
+                    <h6 class="text-muted text-center mt-2">Download App</h6>
+                    <a href="#"><img
+                            src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                            alt="App Store" height="40"></a>
+                    <a href="#"><img
+                            src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/512px-Google_Play_Store_badge_EN.svg.png"
+                            alt="Google Play" height="40"></a>
+                </div>
+
+                <!-- Social Media Icons -->
+                <div class="col-md-4 text-center text-md-end">
+                    <a href="#" class="text-muted me-3"><i class="fab fa-facebook-f fa-lg"></i></a>
+                    <a href="#" class="text-muted me-3"><i class="fab fa-x-twitter fa-lg"></i></a>
+                    <a href="#" class="text-muted me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                    <a href="#" class="text-muted me-3"><i class="fab fa-linkedin-in fa-lg"></i></a>
+                    <a href="#" class="text-muted"><i class="fa-brands fa-threads fa-lg"></i></a>
+                </div>
+            </div>
+
+            <!-- Disclaimer -->
+            <div class="text-muted small mt-3">
+                “Blinkit” is owned & managed by "Blink Commerce Private Limited" and is not related, linked or
+                interconnected in whatsoever manner or nature, to “GROFFR.COM” which is a real estate services
+                business operated by “Redstone Consultancy Services Private Limited”.
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== Footer Section ends here ======= -->
+</body>
+
+</html>

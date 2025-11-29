@@ -1,0 +1,201 @@
+/* ==== Header Section ==== */
+header {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.header-container {
+  max-width: 1580px;
+  margin: auto;
+  padding: 10px 20px;
+}
+
+.logo {
+  font-size: 45px;
+  font-weight: bold;
+  margin: 0px 20px;
+}
+
+.logo span {
+  color: #ffc107; /* yellow for 'blink' */
+}
+
+.logo strong {
+  color: #5fa603; /* green for 'it' */
+}
+
+.delivery-content {
+  margin-left: 30px;
+}
+
+.delivery-content strong {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.delivery-content small {
+  font-size: 13px;
+  color: rgb(0, 0, 0);
+}
+
+.search-bar {
+  max-width: 650px;
+  margin-left: 150px;
+}
+
+.search-bar input {
+  width: 100%;
+  border-radius: 10px;
+  padding-left: 40px;
+  background: #f3f3f3;
+}
+
+.search-icon {
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  color: #888;
+}
+
+.login-btn {
+  font-size: 25px;
+  text-decoration: none;
+  color: black;
+}
+
+.cart-btn {
+  background: #f2f2f2;
+  border: none;
+  border-radius: 10px;
+  padding: 6px 12px;
+}
+
+@media (max-width: 768px) {
+  .location-text {
+    font-size: 12px;
+  }
+
+  .search-bar {
+    margin: auto;
+  }
+
+  .search-bar input {
+    font-size: 14px;
+  }
+
+  .cart-btn {
+    padding: 4px 8px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 350px) {
+  .logo {
+    font-size: 25px;
+    font-weight: bold;
+    margin: 0px 10px;
+    text-align: center;
+  }
+
+  .search-bar {
+    margin: auto;
+  }
+
+  .search-bar input {
+    font-size: 10px;
+  }
+
+  .cart-btn {
+    padding: 4px 8px;
+    font-size: 14px;
+  }
+}
+/* ===== Header Section ends here =====  */
+
+/* ===== Banner Section Start here =====  */
+.banner-section {
+  width: 100%;
+}
+
+.upper-banner,
+.lower-banners {
+  max-width: 1300px;
+  margin: auto;
+  cursor: pointer;
+}
+
+.upper-banner img {
+  width: 100%;
+}
+
+.lower-banners {
+  display: flex;
+  justify-content: center;
+}
+
+/* ===== Banner Section ends here =====  */
+
+/* ===== Display All Categories Section Start here =====  */
+.categories {
+  width: 100%;
+}
+
+.category-card img {
+  cursor: pointer;
+}
+
+
+/* ==== Styling All Product Cards ====== */
+.product-cart {
+  width: 220px !important ;
+  cursor: pointer;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  height: 100%;
+}
+
+.card-body .product-details {
+  flex-grow: 1; 
+}
+
+.card-body {
+  margin-top: auto; 
+}
+
+.add-btn{
+  background: #f3f8ed !important;
+  font-weight: 500 !important;
+}
+
+.add-btn:hover{
+color: #198754 !important;
+}
+
+/* delivery time (8 mins) */
+.delivery-time {
+  background: #f1f1f198;
+  width: 60px;
+  font-size: 9px !important;
+  margin-left: 15px;
+  font-weight: bold;
+  padding: 2px;
+}
+
+
+/* ===== Styling Footer ======= */
+.footer-section{
+  background-color: #fcfcfc;
+}
+
+.footer-section li, .useful-links a{
+  line-height: 30px;
+  cursor: pointer;
+}
